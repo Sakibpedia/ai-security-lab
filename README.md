@@ -1,9 +1,5 @@
 # AI Security Lab
 
-[![CI: promptshield](https://github.com/Sakibpedia/promptshield/actions/workflows/ci.yml/badge.svg)](https://github.com/Sakibpedia/promptshield/actions/workflows/ci.yml)
-[![CI: portlens](https://github.com/Sakibpedia/portlens/actions/workflows/ci.yml/badge.svg)](https://github.com/Sakibpedia/portlens/actions/workflows/ci.yml)
-[![CI: secretsentinel](https://github.com/Sakibpedia/secretsentinel/actions/workflows/ci.yml/badge.svg)](https://github.com/Sakibpedia/secretsentinel/actions/workflows/ci.yml)
-[![CI: anomalyd](https://github.com/Sakibpedia/anomalyd/actions/workflows/ci.yml/badge.svg)](https://github.com/Sakibpedia/anomalyd/actions/workflows/ci.yml)
 [![89 tests](https://img.shields.io/badge/tests-89%20automated-brightgreen.svg)](#the-collection)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
@@ -24,8 +20,8 @@ an afternoon. All four are defensive, open source, and MIT licensed.
 | [**secretsentinel**](https://github.com/Sakibpedia/secretsentinel) | TypeScript / Node | Credential scanner with Shannon-entropy analysis and SARIF output; zero npm dependencies | 28 |
 | [**anomalyd**](https://github.com/Sakibpedia/anomalyd) | Rust | Unsupervised log anomaly detection using z-scores over six text features; zero crates | 14 |
 
-**89 automated tests total**, all running on GitHub Actions across Linux, macOS
-and Windows where applicable.
+**89 automated tests total**, all run before release with each language's native
+test runner (`pytest`, `go test`, `node:test`, `cargo test`).
 
 ## How they fit together
 
