@@ -23,6 +23,14 @@ an afternoon. All four are defensive, open source, and MIT licensed.
 **89 automated tests total**, all run before release with each language's native
 test runner (`pytest`, `go test`, `node:test`, `cargo test`).
 
+## Advanced project: Atlas RAG
+
+[**Atlas RAG**](https://github.com/Sakibpedia/atlas-rag) goes deeper into AI: an
+agentic retrieval engine where every component is implemented from first
+principles — BPE tokenization, BM25, SVD dense embeddings, a learned logistic
+reranker, a plan/reflect agent loop, grounded answers with abstention, and an IR
+evaluation harness. NumPy is its only runtime dependency. 65 tests.
+
 ## How they fit together
 
 ```mermaid
